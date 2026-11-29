@@ -4,10 +4,9 @@ The `lnpg` command imports a graph into DuckDB so you can query it with SQL and 
 
 ## Install and run
 
-Use Python 3.10 or later. From the repository root, enter `cli/`. The same commands work at the root of the CLI source distribution.
+Use Python 3.10 or later. From the repository root, enter `cli/`. If you extracted the CLI source distribution, start in the directory containing `pyproject.toml`.
 
 ```sh
-cd cli
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install .
