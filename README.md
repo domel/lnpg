@@ -13,4 +13,4 @@ Start with the [quick reproduction run](cli/README.md#reproduce-the-evaluation).
 
 The code, grammars, scripts and original examples are available under the [MIT License](LICENSE). The bundled Wikidata snapshot and its projections use [CC0 1.0](https://www.wikidata.org/wiki/Wikidata:Licensing).
 
-Cite the version you used. The [citation metadata](CITATION.cff) records the author and software version.
+Cite the version you used. LNPG Toolkit 0.1.0 is archived on Zenodo under DOI [`10.5281/zenodo.24660011`](https://doi.org/10.5281/zenodo.24660011). See [citation metadata](CITATION.cff) for the author and version.
