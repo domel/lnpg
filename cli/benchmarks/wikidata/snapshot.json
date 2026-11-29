@@ -1,0 +1,134 @@
+{
+  "retrieved": "2026-11-29",
+  "license": "CC0-1.0",
+  "property": "P39",
+  "office": "Q11696",
+  "people": [
+    {
+      "id": "Q35171",
+      "revision": 2575448365,
+      "source": "https://www.wikidata.org/wiki/Special:EntityData/Q35171.json?revision=2575448365",
+      "claims": [
+        {
+          "id": "q35171$6413E6AB-98DE-4415-92EB-4E3CB5DDD2F4",
+          "rank": "normal",
+          "start": {
+            "time": "+1885-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "end": {
+            "time": "+1889-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "references": [
+            {
+              "hash": "2a76fd85ef33a1db1673be3d53e39fd32705ab7c",
+              "urls": [
+                "https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "q35171$7cb97918-45b0-c1a8-63e3-11937de1ba79",
+          "rank": "normal",
+          "start": {
+            "time": "+1893-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "end": {
+            "time": "+1897-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "references": [
+            {
+              "hash": "c7366ab57dcd36317092d13eddcc763e3499c26a",
+              "urls": [
+                "https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Q35498",
+      "revision": 2574958907,
+      "source": "https://www.wikidata.org/wiki/Special:EntityData/Q35498.json?revision=2574958907",
+      "claims": [
+        {
+          "id": "q35498$BDF8F4B3-E194-4F1B-A5D5-791F6772040A",
+          "rank": "normal",
+          "start": {
+            "time": "+1881-09-19T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "end": {
+            "time": "+1885-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "references": []
+        }
+      ]
+    },
+    {
+      "id": "Q35678",
+      "revision": 2574717745,
+      "source": "https://www.wikidata.org/wiki/Special:EntityData/Q35678.json?revision=2574717745",
+      "claims": [
+        {
+          "id": "Q35678$d6059f97-494e-8b82-13c5-478bae2ed560",
+          "rank": "normal",
+          "start": {
+            "time": "+1889-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "end": {
+            "time": "+1893-03-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "references": [
+            {
+              "hash": "6cd635e7171ed3ee03665b657d0c8a9b197dfd7e",
+              "urls": [
+                "https://www.whitehouse.gov/about-the-white-house/presidents/benjamin-harrison/"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

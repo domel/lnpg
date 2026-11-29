@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use the LNPG toolkit, cite the version you used."
+title: "LNPG Toolkit"
+type: software
+authors:
+  - given-names: Dominik
+    family-names: Tomaszuk
+version: "0.1.0"
+license: MIT

@@ -1,0 +1,31 @@
+VERSION "1.2"
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wds: <http://www.wikidata.org/entity/statement/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wdref: <http://www.wikidata.org/reference/>
+PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
+PREFIX pr: <http://www.wikidata.org/prop/reference/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+wd:Q35171 wdt:P39 wd:Q11696 .
+wd:Q35498 wdt:P39 wd:Q11696 .
+wd:Q35678 wdt:P39 wd:Q11696 .
+wdref:2a76fd85ef33a1db1673be3d53e39fd32705ab7c pr:P854 <https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/> .
+wdref:6cd635e7171ed3ee03665b657d0c8a9b197dfd7e pr:P854 <https://www.whitehouse.gov/about-the-white-house/presidents/benjamin-harrison/> .
+wdref:c7366ab57dcd36317092d13eddcc763e3499c26a pr:P854 <https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/> .
+wds:Q35171-6413E6AB-98DE-4415-92EB-4E3CB5DDD2F4 pq:P580 "1885-03-04"^^xsd:date .
+wds:Q35171-6413E6AB-98DE-4415-92EB-4E3CB5DDD2F4 pq:P582 "1889-03-04"^^xsd:date .
+wds:Q35171-6413E6AB-98DE-4415-92EB-4E3CB5DDD2F4 prov:wasDerivedFrom wdref:2a76fd85ef33a1db1673be3d53e39fd32705ab7c .
+wds:Q35171-6413E6AB-98DE-4415-92EB-4E3CB5DDD2F4 rdf:reifies <<( wd:Q35171 wdt:P39 wd:Q11696 )>> .
+wds:Q35171-7cb97918-45b0-c1a8-63e3-11937de1ba79 pq:P580 "1893-03-04"^^xsd:date .
+wds:Q35171-7cb97918-45b0-c1a8-63e3-11937de1ba79 pq:P582 "1897-03-04"^^xsd:date .
+wds:Q35171-7cb97918-45b0-c1a8-63e3-11937de1ba79 prov:wasDerivedFrom wdref:c7366ab57dcd36317092d13eddcc763e3499c26a .
+wds:Q35171-7cb97918-45b0-c1a8-63e3-11937de1ba79 rdf:reifies <<( wd:Q35171 wdt:P39 wd:Q11696 )>> .
+wds:Q35498-BDF8F4B3-E194-4F1B-A5D5-791F6772040A pq:P580 "1881-09-19"^^xsd:date .
+wds:Q35498-BDF8F4B3-E194-4F1B-A5D5-791F6772040A pq:P582 "1885-03-04"^^xsd:date .
+wds:Q35498-BDF8F4B3-E194-4F1B-A5D5-791F6772040A rdf:reifies <<( wd:Q35498 wdt:P39 wd:Q11696 )>> .
+wds:Q35678-d6059f97-494e-8b82-13c5-478bae2ed560 pq:P580 "1889-03-04"^^xsd:date .
+wds:Q35678-d6059f97-494e-8b82-13c5-478bae2ed560 pq:P582 "1893-03-04"^^xsd:date .
+wds:Q35678-d6059f97-494e-8b82-13c5-478bae2ed560 prov:wasDerivedFrom wdref:6cd635e7171ed3ee03665b657d0c8a9b197dfd7e .
+wds:Q35678-d6059f97-494e-8b82-13c5-478bae2ed560 rdf:reifies <<( wd:Q35678 wdt:P39 wd:Q11696 )>> .

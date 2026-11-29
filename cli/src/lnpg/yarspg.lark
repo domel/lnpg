@@ -1,0 +1,18 @@
+// Directed Core profile of YARS-PG (Szeremeta, Tomaszuk and Angles, 2024).
+start: statement*
+?statement: "(" id labels? properties? ")" -> node
+          | "(" id ")" "-" "(" edge_body ")" "->" "(" id ")" -> edge
+edge_body: id? labels? properties?
+id: IDENT
+labels: "{" [string ("," string)*] "}"
+properties: "[" [pair ("," pair)*] "]"
+pair: string ":" value
+?value: string -> primitive
+      | "[" value ("," value)* "]" -> list_value
+      | "{" pair ("," pair)* "}" -> struct
+      | "{" value ("," value)* "}" -> collection
+string: STRING
+IDENT: /[A-Za-z_][A-Za-z_0-9]*/
+STRING: /"([^"\\\r\n]|\\[tbnrf"'\\])*"/
+%ignore /[ \t\r\n]+/
+%ignore /#[^\r\n\f]*/

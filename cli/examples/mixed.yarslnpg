@@ -1,0 +1,11 @@
+# Explicit node declarations are optional for bare endpoints.
+(alice {"Person"} ["age":30])
+(bob {"Person"} ["age":35])
+(charlie {"Person"})
+(alice)-(e1 {"knows"} ["since":2020])->(bob)
+~(bob)-(e2 {"trusts"})->(charlie)
+(r1)-(e3 {"rdf:reifies"})->(&e2)
+(&e1)-(e4 {"reportedBy"})->(r1)
+(&e1)-(e5 {"supports"} ["confidence":0.9])->(&e2)
+(r2)-(e6 {"describes"})->(&e5)
+(alice)-(e7 {"knows"} ["since":2020])->(bob)

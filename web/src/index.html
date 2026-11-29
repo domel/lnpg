@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LNPG round-trip demo</title>
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f4f4">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#181818">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <main id="main" tabindex="-1">
+    <header>
+      <h1>LNPG round-trip demo</h1>
+      <p>Check whether Wikidata records for four U.S. presidential terms keep their dates and references after export and reimport. The graph and queries run in your browser.</p>
+    </header>
+
+    <div class="layout">
+      <section class="controls" aria-labelledby="input-title">
+        <h2 id="input-title">Input format</h2>
+        <form id="run-form">
+          <fieldset>
+            <legend class="visually-hidden">Choose the graph format</legend>
+            <label><input type="radio" name="format" value="ttl" checked aria-labelledby="ttl-title" aria-describedby="ttl-help"><span><span id="ttl-title">Turtle 1.2</span><small id="ttl-help">RDF 1.2 triples</small></span></label>
+            <label><input type="radio" name="format" value="yarspg" aria-labelledby="pg-title" aria-describedby="pg-help"><span><span id="pg-title">YARS-PG Core</span><small id="pg-help">Directed property graph</small></span></label>
+          </fieldset>
+          <button id="run">Run round trip</button>
+        </form>
+        <p id="status" role="status"></p>
+      </section>
+
+      <section id="results" aria-labelledby="results-title" hidden>
+        <div class="results-heading">
+          <h2 id="results-title">Query results</h2>
+          <a id="download">Download exported graph</a>
+        </div>
+        <div id="comparison" role="group" aria-label="Result to display" aria-describedby="comparison-help">
+          <button type="button" data-view="before" aria-pressed="true">After import</button>
+          <button type="button" data-view="after" aria-pressed="false">After reimport</button>
+          <button type="button" data-view="expected" aria-pressed="false">Reference rows</button>
+        </div>
+        <p id="comparison-help">
+          <strong>After import</strong> shows the SQL result from the original graph.
+          <strong>After reimport</strong> runs the same query on the exported graph.
+          <strong>Reference rows</strong> are the expected results from Wikidata.
+          All three views should match.
+        </p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Query result rows">
+          <table id="rows" role="table"></table>
+        </div>
+        <details>
+          <summary>SQL query</summary>
+          <p class="disclosure-help">The demo runs this query in DuckDB after the initial import and again after reimporting the exported graph.</p>
+          <pre id="sql"></pre>
+        </details>
+        <details>
+          <summary>Input graph</summary>
+          <p class="disclosure-help">This is the original Wikidata example in the selected format, as read before import.</p>
+          <pre id="input"></pre>
+        </details>
+        <details>
+          <summary>LNPG representation</summary>
+          <p class="disclosure-help">This is the graph reconstructed from DuckDB after the initial import, written in YARS-LNPG.</p>
+          <pre id="lnpg"></pre>
+        </details>
+        <details>
+          <summary>Exported graph</summary>
+          <p class="disclosure-help">This is the graph written back from DuckDB in the same format. Its text can differ while the graph data stays the same.</p>
+          <pre id="output"></pre>
+        </details>
+      </section>
+      <div class="empty-results">
+        <h2>Query results</h2>
+        <p>Run the round trip to compare query results with the reference rows.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

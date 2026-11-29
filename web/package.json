@@ -1,0 +1,20 @@
+{
+  "name": "lnpg-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 8000 --bind 127.0.0.1 --directory dist",
+    "test": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@duckdb/duckdb-wasm": "1.33.1-dev57.0",
+    "oxigraph": "0.5.13",
+    "pyodide": "314.0.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "esbuild": "0.25.12"
+  }
+}

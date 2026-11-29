@@ -1,0 +1,8 @@
+(Q11696)
+(Q35171)
+(Q35498)
+(Q35678)
+(Q35171)-(Q35171_6413E6AB_98DE_4415_92EB_4E3CB5DDD2F4 {"P39"} ["start": "1885-03-04", "end": "1889-03-04", "references": [["2a76fd85ef33a1db1673be3d53e39fd32705ab7c", "https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/"]]])->(Q11696)
+(Q35171)-(Q35171_7cb97918_45b0_c1a8_63e3_11937de1ba79 {"P39"} ["start": "1893-03-04", "end": "1897-03-04", "references": [["c7366ab57dcd36317092d13eddcc763e3499c26a", "https://www.whitehouse.gov/about-the-white-house/presidents/grover-cleveland/"]]])->(Q11696)
+(Q35498)-(Q35498_BDF8F4B3_E194_4F1B_A5D5_791F6772040A {"P39"} ["start": "1881-09-19", "end": "1885-03-04"])->(Q11696)
+(Q35678)-(Q35678_d6059f97_494e_8b82_13c5_478bae2ed560 {"P39"} ["start": "1889-03-04", "end": "1893-03-04", "references": [["6cd635e7171ed3ee03665b657d0c8a9b197dfd7e", "https://www.whitehouse.gov/about-the-white-house/presidents/benjamin-harrison/"]]])->(Q11696)

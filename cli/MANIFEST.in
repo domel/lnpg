@@ -1,0 +1,12 @@
+include CITATION.cff requirements-reproduction.txt
+include examples/*.ttl examples/*.yarspg examples/*.yarslnpg
+include tests/*.py
+include benchmarks/*.py benchmarks/queries/*.sql
+include benchmarks/edge_as_node/*.sql
+include benchmarks/wikidata/*.py benchmarks/wikidata/*.sql benchmarks/wikidata/*.json
+include benchmarks/wikidata/*.csv benchmarks/wikidata/*.ttl benchmarks/wikidata/*.yarspg
+include benchmarks/results/duckdb.csv benchmarks/results/duckdb.csv.meta.json
+include benchmarks/results/formats.csv benchmarks/results/formats.csv.meta.json
+include benchmarks/results/wikidata.csv benchmarks/results/wikidata.csv.meta.json
+include benchmarks/results/layouts.csv benchmarks/results/layouts.csv.meta.json
+include benchmarks/results/layouts-summary.csv

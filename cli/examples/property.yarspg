@@ -1,0 +1,5 @@
+# Directed YARS-PG Core graph
+(alice {"Person"} ["name": "Alice", "aliases": ["Al", "A."], "roles": {"author", "editor"}])
+(bob {"Person"} ["name": "Bob", "office": {"building": "B", "number": "04"}])
+(alice)-(knows1 {"knows"} ["since": "2021"])->(bob)
+(alice)-({"knows"} ["since": "2023"])->(bob)

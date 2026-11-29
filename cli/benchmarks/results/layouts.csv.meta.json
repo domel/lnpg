@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-11-29T09:42:51.613609+00:00",
+  "finished_utc": "2026-11-29T09:43:15.520737+00:00",
+  "platform": "Linux-6.8.0-107-generic-x86_64-with-glibc2.35",
+  "python": "3.14.7",
+  "duckdb": "1.5.6",
+  "threads": 1,
+  "repeats": 5,
+  "quick": false,
+  "queries": [
+    "q01_asserted",
+    "q03_dependencies",
+    "q06_reifiers"
+  ],
+  "synthetic_edges": 10000,
+  "depth_caps": [
+    0,
+    5
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "nested_ratio": 0.3,
+  "unasserted_ratio": 0.2,
+  "fixtures": [
+    "benchmarks/wikidata/tenures.ttl",
+    "benchmarks/wikidata/tenures.yarspg"
+  ],
+  "protocol": "Each pair uses the same in-memory graph and alternates the first layout. Import includes graph validation, CSV staging, loading, checkpoint and publication. File size is measured before reconstruction. Both layouts must reconstruct the input graph. Query answers must match the independent graph computation on warm-up and during the timed run."
+}
